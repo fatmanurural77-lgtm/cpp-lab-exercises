@@ -9,8 +9,9 @@ I'm adding them here as I finish them during the semester.
 ## Data Structures
 - coming soon
 
-To compile any of them:
+To compile and run one of them, go into its folder and:
 
 ```
 g++ main.cpp -o main
+./main
 ```
