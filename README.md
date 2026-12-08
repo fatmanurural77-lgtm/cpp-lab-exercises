@@ -6,6 +6,7 @@ I'm adding them here as I finish them during the semester.
 ## OOP
 - [Lab 01](oop/lab01-basic-functions) - basic functions + tests
 - [Lab 02](oop/lab02-product-struct) - structs, a small product/stock system
+- [Lab 03](oop/lab03-thermostat) - Thermostat class, constructors, getters/setters
 - [Lab 04](oop/lab04-vector2d) - Vector2D class, operator overloading
 
 ## Data Structures
