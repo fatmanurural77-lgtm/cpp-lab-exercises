@@ -5,6 +5,8 @@ I'm adding them here as I finish them during the semester.
 
 ## OOP
 - [Lab 01](oop/lab01-basic-functions) - basic functions + tests
+- [Lab 02](oop/lab02-product-struct) - structs, a small product/stock system
+- [Lab 04](oop/lab04-vector2d) - Vector2D class, operator overloading
 
 ## Data Structures
 - coming soon
@@ -12,6 +14,6 @@ I'm adding them here as I finish them during the semester.
 To compile and run one of them, go into its folder and:
 
 ```
-g++ main.cpp -o main
+g++ *.cpp -o main
 ./main
 ```
