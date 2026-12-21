@@ -10,7 +10,7 @@ I'm adding them here as I finish them during the semester.
 - [Lab 04](oop/lab04-vector2d) - Vector2D class, operator overloading
 
 ## Data Structures
-- coming soon
+- [Week 4](data-structures/week04-recursion) - recursion vs iteration, staircase problem
 
 To compile and run one of them, go into its folder and:
 
