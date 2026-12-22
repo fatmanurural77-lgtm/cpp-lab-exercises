@@ -11,6 +11,7 @@ I'm adding them here as I finish them during the semester.
 
 ## Data Structures
 - [Week 4](data-structures/week04-recursion) - recursion vs iteration, staircase problem
+- [Week 5](data-structures/week05-vectors-lists) - vectors, linked lists, merging sorted lists
 
 To compile and run one of them, go into its folder and:
 
