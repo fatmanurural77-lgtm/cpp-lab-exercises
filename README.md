@@ -12,8 +12,10 @@ I'm adding them here as I finish them during the semester.
 ## Data Structures
 - [Week 4](data-structures/week04-recursion) - recursion vs iteration, staircase problem
 - [Week 5](data-structures/week05-vectors-lists) - vectors, linked lists, merging sorted lists
+- [Week 6](data-structures/week06-stacks) - stacks: printing, sorting, palindromes, balanced brackets
 
-To compile and run one of them, go into its folder and:
+To compile and run one of them, go into its folder and run the commands
+below (folders with more than one program explain it in their own README):
 
 ```
 g++ *.cpp -o main
