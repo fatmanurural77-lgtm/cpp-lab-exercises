@@ -10,6 +10,11 @@ I'm adding them here as I finish them during the semester.
 - [Lab 04](oop/lab04-vector2d) - Vector2D class, operator overloading
 
 ## Data Structures
+
+Labs:
+- [Lab 02](data-structures/lab02-polynomials) - polynomials as linked lists: add, multiply, derivative, console plot (with Hatice Tuğba Bayraktar)
+
+In-class exercises:
 - [Week 4](data-structures/week04-recursion) - recursion vs iteration, staircase problem
 - [Week 5](data-structures/week05-vectors-lists) - vectors, linked lists, merging sorted lists
 - [Week 6](data-structures/week06-stacks) - stacks: printing, sorting, palindromes, balanced brackets
