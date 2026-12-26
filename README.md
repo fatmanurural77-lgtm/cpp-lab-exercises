@@ -12,6 +12,7 @@ I'm adding them here as I finish them during the semester.
 ## Data Structures
 
 Labs:
+- [Lab 01](data-structures/lab01-blob-detection) - finding blobs in a grid with recursive flood fill (with Hatice Tuğba Bayraktar)
 - [Lab 02](data-structures/lab02-polynomials) - polynomials as linked lists: add, multiply, derivative, console plot (with Hatice Tuğba Bayraktar)
 
 In-class exercises:
