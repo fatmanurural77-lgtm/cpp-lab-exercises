@@ -8,6 +8,7 @@ I'm adding them here as I finish them during the semester.
 - [Lab 02](oop/lab02-product-struct) - structs, a small product/stock system
 - [Lab 03](oop/lab03-thermostat) - Thermostat class, constructors, getters/setters
 - [Lab 04](oop/lab04-vector2d) - Vector2D class, operator overloading
+- [Lab 05](oop/lab05-transit-cards) - inheritance, BonusCard and TouristCard built on a TransitCard class
 
 ## Data Structures
 
