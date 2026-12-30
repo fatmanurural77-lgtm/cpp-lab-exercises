@@ -20,6 +20,7 @@ In-class exercises:
 - [Week 4](data-structures/week04-recursion) - recursion vs iteration, staircase problem
 - [Week 5](data-structures/week05-vectors-lists) - vectors, linked lists, merging sorted lists
 - [Week 6](data-structures/week06-stacks) - stacks: printing, sorting, palindromes, balanced brackets
+- [Week 9](data-structures/week09-queues) - queues: menu-driven queue, swapping two queues
 
 To compile and run one of them, go into its folder and run the commands
 below (folders with more than one program explain it in their own README):
