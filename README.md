@@ -15,6 +15,7 @@ I'm adding them here as I finish them during the semester.
 Labs:
 - [Lab 01](data-structures/lab01-blob-detection) - finding blobs in a grid with recursive flood fill (with Hatice Tuğba Bayraktar)
 - [Lab 02](data-structures/lab02-polynomials) - polynomials as linked lists: add, multiply, derivative, console plot (with Hatice Tuğba Bayraktar)
+- [Lab 03](data-structures/lab03-expression-evaluator) - infix to postfix conversion and evaluation with stacks
 
 In-class exercises:
 - [Week 4](data-structures/week04-recursion) - recursion vs iteration, staircase problem
